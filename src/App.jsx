@@ -1,3 +1,15 @@
+import Carte from './components/Carte.jsx'
+import './style/burgers.css'
+
+function App() {
+  return <Carte />
+}
+
+export default App
+
+/* Ancienne version (page de démo Vite), mise en commentaire car
+   App.css et src/assets/ sont absents du dépôt :
+
 
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
@@ -121,3 +133,4 @@ function App() {
 }
 
 export default App
+*/
