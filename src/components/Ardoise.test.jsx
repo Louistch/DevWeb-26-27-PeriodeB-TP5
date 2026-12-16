@@ -6,6 +6,7 @@ describe('Ardoise', () => {
   it('affiche le stand par défaut quand la prop stand est absente', () => {
     render(<Ardoise nom="Le Gourmand" poids={300} />)
     expect(screen.getByText(/Camion en vadrouille/)).toBeInTheDocument()
+    screen.debug()
   })
 })
 
