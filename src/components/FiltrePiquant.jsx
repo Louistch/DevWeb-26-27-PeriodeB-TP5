@@ -9,7 +9,7 @@ export default function FiltrePiquant({burger,seuil}){
             {
                 retenus.map({burger}) => {
                     return <li key={burger.nom}>
-                {burger.nom}
+                 {burger.nom}
                 </li>
                 }
             })
