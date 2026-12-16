@@ -16,4 +16,3 @@ describe('Ardoise', () => {
     expect(screen.queryByText(/Camion en vadrouille/)).not.toBeInTheDocument()
   })
 })
-
